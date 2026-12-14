@@ -1,5 +1,3 @@
-> _Fork_ deze leertaak en ga aan de slag. 
-Onderstaande outline ga je gedurende deze taak in jouw eigen GitHub omgeving uitwerken. 
 De instructie vind je in: [WIKI](https://github.com/fdnd-task/release-candidate/wiki)
 
 # Titel
